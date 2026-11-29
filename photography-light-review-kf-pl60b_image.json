@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "@id": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b#primaryimage",
+  "url": "https://static1.squarespace.com/static/5013f4b2c4aaa4752ac69b17/53836c32e4b05b1c55576880/6adc88de5f03f847f721e1aa/1795936119087/kf-pl-60b-photography-light.jpg?format=1500w",
+  "width": 1500,
+  "height": 1000,
+  "caption": "K&F Concept PL-60B Photography Light Review: Field Test",
+  "inLanguage": "en-GB",
+  "creator": {
+    "@id": "https://www.alanranger.com/#person"
+  },
+  "publisher": {
+    "@id": "https://www.alanranger.com/#org"
+  }
+}
