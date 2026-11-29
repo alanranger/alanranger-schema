@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b#webpage",
+  "url": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b",
+  "name": "K&F Concept PL-60B Photography Light Review: Field Test",
+  "description": "Hands-on K&F Concept PL-60B photography light review: warehouse product fill, easy controls, portability and about 30 minutes of battery use at full power.",
+  "inLanguage": "en-GB",
+  "isPartOf": {
+    "@id": "https://www.alanranger.com/#website"
+  },
+  "about": {
+    "@id": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b#blogposting"
+  },
+  "mainEntity": {
+    "@id": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b#blogposting"
+  }
+}
