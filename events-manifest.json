@@ -1,37 +1,13 @@
 {
-  "generatedAt": "2026-11-17T12:11:54.895Z",
-  "totalEvents": 101,
+  "generatedAt": "2026-12-02T22:54:48.616Z",
+  "totalEvents": 103,
   "entries": [
-    {
-      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct3",
-      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct3",
-      "group": "lessons",
-      "slug": "camera-courses-for-beginners-coventry-oct3",
-      "schemaFileName": "camera-courses-for-beginners-coventry-oct3_event_schema.json",
-      "faqFileName": ""
-    },
     {
       "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-wc34j",
       "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-wc34j",
       "group": "lessons",
       "slug": "camera-courses-for-beginners-coventry-wc34j",
       "schemaFileName": "camera-courses-for-beginners-coventry-wc34j_event_schema.json",
-      "faqFileName": ""
-    },
-    {
-      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-hnp3g",
-      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-hnp3g",
-      "group": "lessons",
-      "slug": "camera-courses-for-beginners-coventry-hnp3g",
-      "schemaFileName": "camera-courses-for-beginners-coventry-hnp3g_event_schema.json",
-      "faqFileName": ""
-    },
-    {
-      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-mw83l",
-      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-mw83l",
-      "group": "lessons",
-      "slug": "camera-courses-for-beginners-coventry-mw83l",
-      "schemaFileName": "camera-courses-for-beginners-coventry-mw83l_event_schema.json",
       "faqFileName": ""
     },
     {
@@ -51,6 +27,14 @@
       "faqFileName": ""
     },
     {
+      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-hnp3g",
+      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-hnp3g",
+      "group": "lessons",
+      "slug": "camera-courses-for-beginners-coventry-hnp3g",
+      "schemaFileName": "camera-courses-for-beginners-coventry-hnp3g_event_schema.json",
+      "faqFileName": ""
+    },
+    {
       "url": "https://www.alanranger.com/beginners-photography-lessons/lightroom-photo-editing-classes-wk2-55f3d",
       "pathKey": "/beginners-photography-lessons/lightroom-photo-editing-classes-wk2-55f3d",
       "group": "lessons",
@@ -67,6 +51,14 @@
       "faqFileName": ""
     },
     {
+      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-mw83l",
+      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-mw83l",
+      "group": "lessons",
+      "slug": "camera-courses-for-beginners-coventry-mw83l",
+      "schemaFileName": "camera-courses-for-beginners-coventry-mw83l_event_schema.json",
+      "faqFileName": ""
+    },
+    {
       "url": "https://www.alanranger.com/beginners-photography-lessons/lightroom-photo-editing-classes-wk3-42ynf",
       "pathKey": "/beginners-photography-lessons/lightroom-photo-editing-classes-wk3-42ynf",
       "group": "lessons",
@@ -80,6 +72,30 @@
       "group": "lessons",
       "slug": "camera-courses-for-beginners-week-1",
       "schemaFileName": "camera-courses-for-beginners-week-1_event_schema.json",
+      "faqFileName": ""
+    },
+    {
+      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct1",
+      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct1",
+      "group": "lessons",
+      "slug": "camera-courses-for-beginners-coventry-oct1",
+      "schemaFileName": "camera-courses-for-beginners-coventry-oct1_event_schema.json",
+      "faqFileName": ""
+    },
+    {
+      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct2",
+      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct2",
+      "group": "lessons",
+      "slug": "camera-courses-for-beginners-coventry-oct2",
+      "schemaFileName": "camera-courses-for-beginners-coventry-oct2_event_schema.json",
+      "faqFileName": ""
+    },
+    {
+      "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct3",
+      "pathKey": "/beginners-photography-lessons/camera-courses-for-beginners-coventry-oct3",
+      "group": "lessons",
+      "slug": "camera-courses-for-beginners-coventry-oct3",
+      "schemaFileName": "camera-courses-for-beginners-coventry-oct3_event_schema.json",
       "faqFileName": ""
     },
     {
@@ -248,22 +264,6 @@
       "group": "lessons",
       "slug": "lightroom-photo-editing-classes-wk3-7cd64",
       "schemaFileName": "lightroom-photo-editing-classes-wk3-7cd64_event_schema.json",
-      "faqFileName": ""
-    },
-    {
-      "url": "https://www.alanranger.com/photographic-workshops-near-me/norfolk-photography-workshop",
-      "pathKey": "/photographic-workshops-near-me/norfolk-photography-workshop",
-      "group": "workshops",
-      "slug": "norfolk-photography-workshop",
-      "schemaFileName": "norfolk-photography-workshop_event_schema.json",
-      "faqFileName": ""
-    },
-    {
-      "url": "https://www.alanranger.com/photographic-workshops-near-me/abstract-and-macro-photography-workshop-coventry",
-      "pathKey": "/photographic-workshops-near-me/abstract-and-macro-photography-workshop-coventry",
-      "group": "workshops",
-      "slug": "abstract-and-macro-photography-workshop-coventry",
-      "schemaFileName": "abstract-and-macro-photography-workshop-coventry_event_schema.json",
       "faqFileName": ""
     },
     {
@@ -651,6 +651,14 @@
       "faqFileName": ""
     },
     {
+      "url": "https://www.alanranger.com/photographic-workshops-near-me/norfolk-photography-workshop",
+      "pathKey": "/photographic-workshops-near-me/norfolk-photography-workshop",
+      "group": "workshops",
+      "slug": "norfolk-photography-workshop",
+      "schemaFileName": "norfolk-photography-workshop_event_schema.json",
+      "faqFileName": ""
+    },
+    {
       "url": "https://www.alanranger.com/photographic-workshops-near-me/long-exposure-photography-workshop-kenilworth1",
       "pathKey": "/photographic-workshops-near-me/long-exposure-photography-workshop-kenilworth1",
       "group": "workshops",
@@ -712,6 +720,14 @@
       "group": "workshops",
       "slug": "batsford-arboretum-autumn-photography-29oct",
       "schemaFileName": "batsford-arboretum-autumn-photography-29oct_event_schema.json",
+      "faqFileName": ""
+    },
+    {
+      "url": "https://www.alanranger.com/photographic-workshops-near-me/peak-district-photography-workshops-autumn",
+      "pathKey": "/photographic-workshops-near-me/peak-district-photography-workshops-autumn",
+      "group": "workshops",
+      "slug": "peak-district-photography-workshops-autumn",
+      "schemaFileName": "peak-district-photography-workshops-autumn_event_schema.json",
       "faqFileName": ""
     },
     {

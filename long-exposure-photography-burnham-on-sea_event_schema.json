@@ -95,6 +95,34 @@
           }
         }
       },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.0",
+        "reviewCount": 1,
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Mick Hughes"
+          },
+          "reviewBody": "My wife and I approached Alan to provide \"next stage\" training after attending a DSLR beginners college night class course.    We attended an intial \"photo critique\" session which we found both enjoyable and informative, with plenty of constructive criticism being provided.    We intend to subscr...",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "4",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2015-01-15",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Trustpilot"
+          }
+        }
+      ],
       "potentialAction": {
         "@type": "RegisterAction",
         "target": "https://www.alanranger.com/photographic-workshops-near-me/long-exposure-photography-burnham-on-sea"
