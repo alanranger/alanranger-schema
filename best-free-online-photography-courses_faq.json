@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.alanranger.com/blog-on-photography/best-free-online-photography-courses#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best free online photography course?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends what you need. For a structured path with exams and certificates, the Alan Ranger Photography Academy free trial covers the most ground (60 modules, 30 exams). For a fully free academic grounding, Open University OpenLearn is the strongest. Alison offers the longest free diploma-style syllabus if you can accept adverts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you really learn photography online for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes - the fundamentals of exposure, focus and composition are all teachable online for free. What free routes rarely give you is structure, feedback on your own images and accountability, which is where paid tuition or mentoring earns its keep."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do free photography courses give you a certificate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some do. OpenLearn issues a free statement of participation, the Alan Ranger Academy issues certificates for exams passed during the free trial, and Alison lets you earn a certificate free but charges to download it. Most free tutorial libraries and YouTube offer nothing formal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Alan Ranger Academy really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 14-day trial is genuinely free with no card required, and it opens all 60 modules, the 30 exams and the practical assignments. The paid membership (£79/yr) adds the applied-learning guides, the 741-page eBook, practice packs, checklists and direct Q&A."
+      }
+    }
+  ]
+}
