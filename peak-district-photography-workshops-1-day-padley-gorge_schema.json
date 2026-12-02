@@ -50,24 +50,24 @@
     {
       "@type": "Product",
       "name": "PEAK DISTRICT Photography Workshops - 1 Day Padley Gorge",
-      "sku": "SQ8457424",
+      "sku": "SQ2363666",
       "brand": {
         "@type": "Brand",
         "name": "Alan Ranger Photography"
       },
-      "description": "Join me in the Peak District in Hope Valley. Padley Gorge and Bolehill Quarry throughout the year on Peak District photography workshops | All levels welcome Summary Location: Peak District - Derbyshire Dates: Sun 1 st Nov 2026 - 09:30 - 16:00 Sat 22 nd May 2027 - 09:30 - 16:00 Sat 16 th Oct 2027 - 09:30 - 16:00 Sun 7 th Nov 2027 - 09:30 - 16:00 Participants: Max 6 Fitness: 3. Moderate Experience Level: Beginner to Advanced Equipment Needed: DSLR or Mirrorless Camera and Tripod Photography Workshop Event Details: Padley Gorge And Bolehill Quarry Description: This Peak District photography...",
+      "description": "Join me in the Peak District in Hope Valley. Padley Gorge and Bolehill Quarry throughout the year on Peak District photography workshops | All levels welcome Summary Location: Peak District - Derbyshire Dates: Sat 22 nd May 2027 - 09:30 - 16:00 Sat 16 th Oct 2027 - 09:30 - 16:00 Thu 28 th Oct 2027 - 09:30 - 16:00 Sun 7 th Nov 2027 - 09:30 - 16:00 Participants: Max 6 Fitness: 3. Moderate Experience Level: Beginner to Advanced Equipment Needed: DSLR or Mirrorless Camera and Tripod Photography Workshop Event Details: Padley Gorge And Bolehill Quarry Description: This Peak District photography...",
       "image": "https://images.squarespace-cdn.com/content/v1/5013f4b2c4aaa4752ac69b17/f6bd9c81-8d71-40ff-8af4-680c9b2b5874/Bolehill+Oct+2025+-+%2301.jpg",
       "url": "https://www.alanranger.com/photo-workshops-uk/landscape-peak-district-photography-workshops-derbyshire",
       "offers": [
         {
           "@type": "Offer",
-          "sku": "SQ8457424",
+          "sku": "SQ2363666",
           "price": "150.00",
           "priceCurrency": "GBP",
-          "availability": "https://schema.org/OutOfStock",
+          "availability": "https://schema.org/InStock",
           "validFrom": "2019-06-28",
-          "priceValidUntil": "2027-12-31",
-          "name": "Padley and Bolehill Sun 1st Nov  2026 09:30am - 4:00pm",
+          "priceValidUntil": "2027-05-22",
+          "name": "Padley and Bolehill Sat 22nd May 2027 - 09:30 - 16:00",
           "priceSpecification": {
             "price": "150.00",
             "priceCurrency": "GBP"
@@ -104,13 +104,13 @@
         },
         {
           "@type": "Offer",
-          "sku": "SQ2363666",
+          "sku": "SQ3794821",
           "price": "150.00",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
           "validFrom": "2019-06-28",
-          "priceValidUntil": "2027-05-22",
-          "name": "Padley and Bolehill Sat 22nd May 2027 - 09:30 - 16:00",
+          "priceValidUntil": "2027-10-16",
+          "name": "Padley and Bolehill Sat 16th Oct  2027 - 09:30 - 16:00",
           "priceSpecification": {
             "price": "150.00",
             "priceCurrency": "GBP"
@@ -147,13 +147,13 @@
         },
         {
           "@type": "Offer",
-          "sku": "SQ3794821",
+          "sku": "SQ8457424",
           "price": "150.00",
           "priceCurrency": "GBP",
           "availability": "https://schema.org/InStock",
           "validFrom": "2019-06-28",
-          "priceValidUntil": "2027-10-16",
-          "name": "Padley and Bolehill Sat 16th Oct  2027 09:30am - 4:00pm",
+          "priceValidUntil": "2027-10-28",
+          "name": "Padley and Bolehill Thu 28th Oct 2027 - 09:30 - 16:00",
           "priceSpecification": {
             "price": "150.00",
             "priceCurrency": "GBP"
@@ -196,7 +196,7 @@
           "availability": "https://schema.org/InStock",
           "validFrom": "2019-06-28",
           "priceValidUntil": "2027-11-07",
-          "name": "Padley and Bolehill Sun 7th Nov  2027 09:30am - 4:00pm",
+          "name": "Padley and Bolehill Sun 7th Nov  2027 - 09:30 - 16:00",
           "priceSpecification": {
             "price": "150.00",
             "priceCurrency": "GBP"
