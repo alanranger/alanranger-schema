@@ -1,5 +1,5 @@
 /**
- * First-touch ChatGPT ad visit, plus Academy trial and upgrade events.
+ * ChatGPT visit source, plus Academy trial and upgrade events. A later ad click replaces an earlier organic ChatGPT visit. An earlier ad visit stays.
  * https://schema.alanranger.com/loaders/visit-source.js
  * Loaded from the site header and the landing-page loader. The first touch stays in memory until performance or marketing cookies are accepted.
  * The OpenAI pixel is separate: it loads only after marketing cookies are accepted, and only on ad landings, order confirmations and the Academy trial return.
@@ -42,14 +42,17 @@
     return allowed() || marketingAllowed();
   }
 
-  function draftVisit() {
-    if (pending || readStored()) return;
+  function paidMedium(medium) {
+    return medium === 'cpc' || medium === 'paid';
+  }
+
+  function visitFromQuery() {
     var qp = new URLSearchParams(location.search || '');
     var source = (qp.get('utm_source') || '').trim().toLowerCase();
-    if (source !== 'chatgpt') return;
+    if (source !== 'chatgpt') return null;
     var medium = (qp.get('utm_medium') || '').trim().toLowerCase();
-    pending = {
-      src: medium === 'cpc' ? 'chatgpt-ads' : 'chatgpt',
+    return {
+      src: paidMedium(medium) ? 'chatgpt-ads' : 'chatgpt',
       utm_source: source,
       utm_medium: medium || null,
       utm_campaign: qp.get('utm_campaign') || null,
@@ -59,9 +62,43 @@
     };
   }
 
+  function earlierTouch(stored) {
+    return {
+      src: stored.src,
+      utm_source: stored.utm_source,
+      utm_medium: stored.utm_medium,
+      utm_campaign: stored.utm_campaign,
+      utm_content: stored.utm_content,
+      landing_path: stored.landing_path,
+      at: stored.at
+    };
+  }
+
+  function adReplacesOrganic(stored, next) {
+    return !!(stored && stored.src === 'chatgpt' && next && next.src === 'chatgpt-ads');
+  }
+
+  function draftVisit() {
+    var next = visitFromQuery();
+    if (!next) return;
+    var stored = readStored();
+    if ((stored && stored.src === 'chatgpt-ads') || (pending && pending.src === 'chatgpt-ads')) return;
+    if (adReplacesOrganic(stored, next) || adReplacesOrganic(pending, next)) {
+      next.previous = earlierTouch(stored && stored.src === 'chatgpt' ? stored : pending);
+      pending = next;
+      return;
+    }
+    if (pending || stored) return;
+    pending = next;
+  }
+
   function commitVisit() {
-    if (!consented() || readStored() || !pending) return;
+    if (!consented() || !pending) return;
+    var stored = readStored();
+    if (stored && stored.src === 'chatgpt-ads') return;
+    if (stored && !adReplacesOrganic(stored, pending)) return;
     writeStored(pending);
+    pending = null;
   }
 
   function capture() {
