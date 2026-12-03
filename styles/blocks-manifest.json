@@ -1,10 +1,10 @@
 {
- "content": "5b04bdb918",
+ "content": "b5f88c9589",
  "scope": "risk",
- "pages_read": 490,
- "styled_blocks_on_site": 3088,
- "blocks_in_file": 360,
- "unique_groups": 287,
+ "pages_read": 491,
+ "styled_blocks_on_site": 3102,
+ "blocks_in_file": 357,
+ "unique_groups": 285,
  "pages_in_file": 68,
  "damaged_fixed": [
   {
@@ -40,7 +40,12 @@
    "source": "paste Blog Posts/how-to-photograph-a-solar-eclipse-uk/02-intro-and-styles.html"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "key": "https://www.alanranger.com/blog-on-photography/photography-light-review-kf-pl60b|block-yui_3_17_2_1_1792839334312_5518|0",
+   "stripped": 1
+  }
+ ],
  "notes": [
   "https://www.alanranger.com/home|block-yui_3_17_2_1_1782144021530_48809|0: dropped @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap')"
  ]
