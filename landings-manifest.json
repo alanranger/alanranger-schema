@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:38:19.424Z",
+  "generatedAt": "2026-12-09T09:54:34.794Z",
   "pages": {
     "/about-alan-ranger": {
       "file": "about-alan-ranger_landing_schema.json"
@@ -78,6 +78,9 @@
     },
     "/outdoor-photography-exposure-calculator": {
       "file": "outdoor-photography-exposure-calculator_landing_schema.json"
+    },
+    "/photo-critique-online": {
+      "file": "photo-critique-online_landing_schema.json"
     },
     "/photo-editing-course-coventry": {
       "file": "photo-editing-course-coventry_landing_schema.json"
