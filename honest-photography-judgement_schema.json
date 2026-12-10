@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.alanranger.com/blog-on-photography/honest-photography-judgement#webpage",
+  "url": "https://www.alanranger.com/blog-on-photography/honest-photography-judgement",
+  "name": "Honest Photography Judgement — See Before You Score",
+  "description": "Honest photography judgement starts with intention, not a scoring sheet. A practical guide to judging your own images beyond camera-club rules and opinions.",
+  "inLanguage": "en-GB",
+  "isPartOf": {
+    "@id": "https://www.alanranger.com/#website"
+  },
+  "about": {
+    "@id": "https://www.alanranger.com/blog-on-photography/honest-photography-judgement#blogposting"
+  },
+  "mainEntity": {
+    "@id": "https://www.alanranger.com/blog-on-photography/honest-photography-judgement#blogposting"
+  }
+}
