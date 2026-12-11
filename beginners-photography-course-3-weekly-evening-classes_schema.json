@@ -103,7 +103,7 @@
           "sku": "SQ5559634",
           "price": "150.00",
           "priceCurrency": "GBP",
-          "availability": "https://schema.org/InStock",
+          "availability": "https://schema.org/OutOfStock",
           "validFrom": "2019-04-09",
           "priceValidUntil": "2027-12-31",
           "name": "3wks Wednesdays - Jan 13 - Jan 27 Coventry",
