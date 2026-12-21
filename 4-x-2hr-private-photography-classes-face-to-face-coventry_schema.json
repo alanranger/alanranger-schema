@@ -119,6 +119,14 @@
           "publisher": {
             "@type": "Organization",
             "name": "Google"
+          },
+          "comment": {
+            "@type": "Comment",
+            "author": {
+              "@type": "Organization",
+              "name": "Alan Ranger Photography"
+            },
+            "text": "Thanks Viggo, was a pleasure mentoring you over the 4 private 1-2-1 sessions.  Hopefully you will join the online academy soon and continue your development in photography"
           }
         },
         {
