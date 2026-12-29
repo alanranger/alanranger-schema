@@ -115,7 +115,7 @@
           "name": "Do you offer refunds on the annual membership?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No — the £79 annual isn’t refundable. That’s what the 14-day trial exists for: you can go through every module and exam before paying anything, so committing to the annual should feel like a fully informed decision. Once you upgrade, the twelve months of access are yours to use however you like — work through it in a month or spread it across the year — but access runs out at renewal. Prefer not to commit to a year? The £8.99 monthly plan can be cancelled anytime; part months aren’t refunded."
+            "text": "No — the £79 annual isn’t refundable. That’s what the 14-day trial exists for: you can go through every module and exam before paying anything, so committing to the annual should feel like a fully informed decision. Once you upgrade, the twelve months of access are yours to use however you like — work through it in a month or spread it across the year — and it renews automatically each year unless you cancel before your renewal date. Prefer not to commit to a year? The £8.99 monthly plan can be cancelled anytime; part months aren’t refunded."
           }
         }
       ]
@@ -238,22 +238,6 @@
         {
           "@type": "Offer",
           "category": "Subscription",
-          "name": "Monthly membership",
-          "price": "8.99",
-          "priceCurrency": "GBP",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.alanranger.com/free-online-photography-course",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "8.99",
-            "priceCurrency": "GBP",
-            "billingDuration": 1,
-            "unitCode": "MON"
-          }
-        },
-        {
-          "@type": "Offer",
-          "category": "Subscription",
           "name": "Annual membership",
           "price": "79.00",
           "priceCurrency": "GBP",
@@ -263,8 +247,7 @@
             "@type": "UnitPriceSpecification",
             "price": "79.00",
             "priceCurrency": "GBP",
-            "billingDuration": "P1Y",
-            "unitCode": "ANN"
+            "billingDuration": "P1Y"
           }
         }
       ],
