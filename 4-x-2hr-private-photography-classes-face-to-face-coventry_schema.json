@@ -106,6 +106,33 @@
           "@type": "Review",
           "author": {
             "@type": "Person",
+            "name": "Sridhar Eswaran"
+          },
+          "reviewBody": "Thank you Alan for the valuable session. Very helpful and informative. It was a great learning experience. I would strongly recommend to anyone who wish to start with their photography journey.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2026-12-11",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google"
+          },
+          "comment": {
+            "@type": "Comment",
+            "author": {
+              "@type": "Organization",
+              "name": "Alan Ranger Photography"
+            },
+            "text": "Thanks Sridhar, am glad you found the 1-2-1 lesson helpful for your composition developmet"
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
             "name": "Viggo Uliana"
           },
           "reviewBody": "I’ve just finished a 4-lesson bundle with Alan, a gift from my parents, and I can’t recommend him highly enough.  In the first lesson we went back to basics: the exposure triangle (shutter speed, aperture and ISO), white balance, and how to handle different shooting situations. It was a lot to take in, but it gave me a really solid foundation. Next we covered depth of field and how the f-stop controls how much of the image is sharp. Alan suggested I switch to aperture priority, which felt like relearning my camera, but it made a real difference to my photos. The third lesson was about lighting, with a still life homework project that was challenging but taught me a lot. In the final lesson we looked at the bigger picture: how to tell a story with a photo, what to include and what to leave out, when to take the shot, and how changing the angle or lighting can change the whole story of a scene.  What makes Alan stand out is his feedback. Each lesson started with a review of my homework, and he’s a no-nonsense teacher who tells you honestly what’s working and what isn’t. That has helped me improve more than anything else. I came away far more observant and intentional with my shots.  Thank you, Alan. I hope to come back one day with a portfolio of professional-looking work. Highly recommended to anyone who wants to improve their photography!",
@@ -677,31 +704,12 @@
             "@type": "Organization",
             "name": "Trustpilot"
           }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Matt Nuttal"
-          },
-          "reviewBody": "Even though I arrived  45 minutes late at Alan's house he still managed to calibrate my laptop and PC monitor, set up and teach me the essentials of Light Room and Nik software and give me lots of very useful hints and tips for editing RAW files. He is a great teacher and I would fully recommend a 1-2-1 session with him which is tailored to each individual. Worth every penny!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "datePublished": "2018-06-14",
-          "publisher": {
-            "@type": "Organization",
-            "name": "Trustpilot"
-          }
         }
       ],
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.96",
-        "reviewCount": 26,
+        "reviewCount": 27,
         "bestRating": "5",
         "worstRating": "1"
       },
