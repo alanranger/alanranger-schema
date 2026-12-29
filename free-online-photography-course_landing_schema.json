@@ -238,22 +238,6 @@
         {
           "@type": "Offer",
           "category": "Subscription",
-          "name": "Monthly membership",
-          "price": "8.99",
-          "priceCurrency": "GBP",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.alanranger.com/free-online-photography-course",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "8.99",
-            "priceCurrency": "GBP",
-            "billingDuration": 1,
-            "unitCode": "MON"
-          }
-        },
-        {
-          "@type": "Offer",
-          "category": "Subscription",
           "name": "Annual membership",
           "price": "79.00",
           "priceCurrency": "GBP",
@@ -263,8 +247,7 @@
             "@type": "UnitPriceSpecification",
             "price": "79.00",
             "priceCurrency": "GBP",
-            "billingDuration": "P1Y",
-            "unitCode": "ANN"
+            "billingDuration": "P1Y"
           }
         }
       ],
