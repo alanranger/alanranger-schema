@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.alanranger.com/blog-on-photography/how-to-photograph-a-solar-eclipse-uk#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I use sunglasses or an ND filter to photograph the eclipse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Sunglasses, neutral-density filters, polarisers, smoked glass and exposed film are not safe for looking at or photographing a partially eclipsed Sun. Only a solar filter certified to ISO 12312-2, mounted over the front of the lens, is safe for the partial phases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What camera settings should I start with for a partial solar eclipse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With a solar filter fitted, a sensible starting point is Manual mode, ISO 100, aperture around f/8, RAW format, and manual focus locked on the Sun's edge. There is no universal shutter speed — bracket several frames across a fast range and check the histogram for a crisp disc without blown highlights."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I photograph a solar eclipse with just my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, especially for wide, atmospheric shots of the eclipse in the landscape. You still need a certified solar filter over the phone's rear lens for every partial phase. Lock focus and exposure by tapping and holding the Sun, use optical rather than digital zoom, and steady the phone on a small tripod."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the next solar eclipse visible from the UK?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "After the deep partial on 12 August 2026, the next partial eclipses visible from the UK fall in 2030 (~50%), 2053, 2066, 2075, 2082 and 2088. A near-total partial (up to 99%) occurs on 3 September 2081, and the next full total solar eclipse visible from the UK is in 2090."
+      }
+    }
+  ]
+}
