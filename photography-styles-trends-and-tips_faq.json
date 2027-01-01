@@ -5,10 +5,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which photography style is most popular in 2025?",
+      "name": "Which photography style is most popular in 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Portrait photography remains the largest share of interest (~18%). This is because portraits serve personal, corporate, and creative needs, from headshots to artistic fine art portraits. Landscape (14%) and travel (12%) are also major growth categories thanks to tourism recovery and social media storytelling."
+        "text": "Portrait photography remains the largest share of interest (about 17% of UK genre searches in 2026). This is because portraits serve personal, corporate, and creative needs, from headshots to artistic fine art portraits. Landscape (14%, up 48%) and wildlife (14%, up 89%) were the fastest-growing major genres in 2026."
       }
     },
     {
@@ -32,7 +32,7 @@
       "name": "What is wildlife photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wildlife photography documents animals in their natural habitats. It requires patience, knowledge of animal behaviour, and often telephoto lenses. Interest in 2025 has risen due to conservation projects and citizen science initiatives."
+        "text": "Wildlife photography documents animals in their natural habitats. It requires patience, knowledge of animal behaviour, and often telephoto lenses. It was the biggest riser in 2026, with searches nearly doubling, helped by conservation projects and citizen science initiatives such as the RSPB Big Garden Birdwatch."
       }
     },
     {
@@ -40,7 +40,7 @@
       "name": "What is macro photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Macro photography magnifies small subjects—like insects, flowers, or textures—often at 1:1 reproduction ratio. A macro lens (90–105mm) or extension tubes are common tools. This genre grew strongly in 2024–25 due to its creative use in social media and fine detail stock imagery."
+        "text": "Macro photography magnifies small subjects—like insects, flowers, or textures—often at 1:1 reproduction ratio. A macro lens (90–105mm) or extension tubes are common tools. Interest held steady through 2026 after strong growth in 2024–25, helped by its creative use in social media and fine detail stock imagery."
       }
     },
     {
@@ -48,7 +48,7 @@
       "name": "What is street photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Street photography captures candid, unposed moments in urban environments. It is often shot with compact cameras or primes in the 28–50mm range. It surged in popularity in 2024 (+30%) as more photographers explored cities post-pandemic."
+        "text": "Street photography captures candid, unposed moments in urban environments. It is often shot with compact cameras or primes in the 28–50mm range. It surged in popularity in 2024–25 and stayed one of the four most-searched genres through 2026."
       }
     },
     {
@@ -64,7 +64,7 @@
       "name": "What is fashion or lifestyle photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fashion and lifestyle photography showcase clothing, accessories, or aspirational living. It often appears in magazines, e-commerce, and influencer campaigns. Budgets for creator-led campaigns in 2025 are rising steadily, supporting this style."
+        "text": "Fashion and lifestyle photography showcase clothing, accessories, or aspirational living. It often appears in magazines, e-commerce, and influencer campaigns. Interest grew strongly in 2026 (up 38%) as creator-led and social-commerce campaigns keep expanding."
       }
     },
     {
@@ -72,7 +72,7 @@
       "name": "What is sports photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sports photography captures live events and action. It demands fast shutter speeds, long lenses, and anticipation of peak moments. Interest in 2025 spiked thanks to global sports events and increased amateur coverage."
+        "text": "Sports photography captures live events and action. It demands fast shutter speeds, long lenses, and anticipation of peak moments. Interest softened in 2026 after the 2024 Olympics and Euros peak, but major events keep demand for action skills high."
       }
     },
     {
@@ -88,7 +88,7 @@
       "name": "What is product photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Product photography highlights items for sale, usually in e-commerce. Clean lighting setups, infinity backgrounds, and focus-stacking are common. It continues to grow with online retail."
+        "text": "Product photography highlights items for sale, usually in e-commerce. Clean lighting setups, infinity backgrounds, and focus-stacking are common. Online retail is still around 28% of UK retail sales, so demand stays steady, although searches to learn it fell in 2026."
       }
     },
     {
@@ -96,7 +96,7 @@
       "name": "What is travel photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Travel photography documents landscapes, cultures, and people from around the world. It’s both documentary and artistic, often blending landscape and street styles. Rising tourism in 2025 has driven renewed interest."
+        "text": "Travel photography documents landscapes, cultures, and people from around the world. It’s both documentary and artistic, often blending landscape and street styles. Record tourism (1.52 billion international arrivals in 2025) keeps driving interest into 2027."
       }
     },
     {
@@ -104,7 +104,7 @@
       "name": "What is fine art photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fine art photography expresses an artistic concept, emotion, or message rather than documenting reality. It is often symbolic and created for exhibitions or collectors. The market is smaller (2% share) but highly specialised."
+        "text": "Fine art photography expresses an artistic concept, emotion, or message rather than documenting reality. It is often symbolic and created for exhibitions or collectors. The market is smaller (about 4% share) but highly specialised."
       }
     },
     {
@@ -112,7 +112,7 @@
       "name": "What is astrophotography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Astrophotography captures celestial objects and night skies. It requires long exposures, tracking mounts, and dark-sky locations. Interest is rising with astro-tourism and affordable star-tracking gear."
+        "text": "Astrophotography captures celestial objects and night skies. It requires long exposures, tracking mounts, and dark-sky locations. Interest cooled in 2026 after the aurora-driven highs of 2024–25, but astro-tourism and affordable star-tracking gear keep it a sizeable niche."
       }
     },
     {
@@ -120,7 +120,7 @@
       "name": "What is underwater photography?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Underwater photography captures marine life and seascapes, requiring housings, strobes, and diving equipment. Though niche, it is growing again with dive-tourism recovery."
+        "text": "Underwater photography captures marine life and seascapes, requiring housings, strobes, and diving equipment. It remains a small, specialist niche with broadly stable interest."
       }
     }
   ]

@@ -5,10 +5,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much can a beginner photographer expect to earn in the UK?",
+      "name": "How much do photographers earn in the UK in 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A beginner photographer in the UK typically earns around £15,000–£20,000 annually if working full-time. Part-time beginners may earn £5,000–£10,000 depending on their niche and location."
+        "text": "Employed photographers typically earn £25,000 to £45,000 a year, according to the National Careers Service. The ONS median for full-time photographers, audio-visual and broadcasting equipment operators was £34,261 in April 2026 (provisional). Freelance earnings depend on day rates and days booked, from about £185 a day on marketplaces to £500–£1,000 for established commercial work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much can a beginner photographer expect to earn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PayScale puts entry-level photographers (under one year) at about £21,553 in total pay, and the National Careers Service gives a starting salary of around £25,000. Freelancers starting out often charge marketplace rates of £185–£200 a day, which would take more than 170 booked days to reach the median salary in turnover."
       }
     },
     {
@@ -16,39 +24,31 @@
       "name": "What are the highest-paying photography niches in the UK?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Commercial and wedding photography generally pay the most, with full-time professionals earning up to £50,000."
+        "text": "On published 2026 UK rate cards, food and drink (£650–£1,200 a full day), commercial and brand (£500–£1,000) and weddings (middle half of bookings £800–£1,395) pay the highest day rates. Marketplace and event work pay the least."
       }
     },
     {
       "@type": "Question",
-      "name": "Does location affect a photographer’s earnings?",
+      "name": "How much do wedding photographers earn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, photographers in major cities like London often earn more due to higher demand, though competition is steeper."
+        "text": "UK couples paid a median of £995 for full-day wedding photography in the year to September 2026, and Bridebook’s 2026 survey gives an average of £1,484. A full-time wedding photographer typically shoots 28–31 weddings a year, which is about £28,000–£46,000 of turnover before costs at those prices."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the importance of having a website for photographers?",
+      "name": "Does location affect how much photographers earn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A website serves as a professional portfolio, helping photographers attract clients and build credibility. When optimised for SEO, it improves local search visibility."
+        "text": "Yes, but London is not automatically top. In 2025 the highest regional median for the occupation was Yorkshire and The Humber (£40,000), then London (£38,500); the lowest was the East of England (£27,000). London freelance day rates run about a third above the UK average, with higher costs to match."
       }
     },
     {
       "@type": "Question",
-      "name": "How can part-time photographers increase their earnings?",
+      "name": "Is AI reducing photographers’ income?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Specialising in in-demand niches, expanding skills, and creating passive income streams can help part-time photographers boost income."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How important is Google My Business for local photographers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Google My Business is crucial for local visibility, helping photographers appear in local searches and build client trust through reviews."
+        "text": "For some work, yes. In January 2026, 58% of Association of Photographers members said they had lost commissioned work to generative AI, with an average loss of £34,900. The same members reported a 10% rise in overall income, as work that needs a real person, product or event still goes to photographers."
       }
     }
   ]
