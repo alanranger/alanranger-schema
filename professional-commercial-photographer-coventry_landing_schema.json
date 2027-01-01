@@ -184,7 +184,35 @@
       ],
       "image": "https://images.squarespace-cdn.com/content/v1/5013f4b2c4aaa4752ac69b17/1734115825840-34VXN0SKFSHVOEL1A3P3/B1490196-+GATEMATE%C2%AE+PREMIUM+LONG+THROW+LOCK+-+DOUBLE+LOCKING+-+2+3-4-+70MM+STAINLES+SHOOT+02.jpg?format=500w",
       "name": "Commercial Photographer Coventry - Product & Packshot",
-      "description": "Commercial photographer in Coventry for product, packshot and brand images across Warwickshire and the West Midlands. Ecommerce, catalogue and advertising."
+      "description": "Commercial photographer in Coventry for product, packshot and brand images across Warwickshire and the West Midlands. Ecommerce, catalogue and advertising.",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5",
+        "reviewCount": 1,
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Neil Emery"
+          },
+          "reviewBody": "Alan was a pleasure to work with.  Chemical resistant sinks are not the most interesting things to shoot, but Alan listened to what we needed and gave us a great set of pics for our new website.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2026-12-18",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google"
+          }
+        }
+      ]
     },
     {
       "@type": "Place",

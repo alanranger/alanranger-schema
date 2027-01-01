@@ -1,12 +1,16 @@
 {
- "content": "b5f88c9589",
+ "content": "f79c1e44d6",
  "scope": "risk",
- "pages_read": 491,
- "styled_blocks_on_site": 3102,
- "blocks_in_file": 357,
- "unique_groups": 285,
- "pages_in_file": 68,
+ "pages_read": 495,
+ "styled_blocks_on_site": 3216,
+ "blocks_in_file": 369,
+ "unique_groups": 294,
+ "pages_in_file": 70,
  "damaged_fixed": [
+  {
+   "key": "https://www.alanranger.com/blog-on-photography/professional-headshots-for-linkedin|block-yui_3_17_2_1_1774989132179_2792|0",
+   "source": "live (intact)"
+  },
   {
    "key": "https://www.alanranger.com/blog-on-photography/photo-editing-software|block-arpeditors2027styles|0",
    "source": "live (intact)"

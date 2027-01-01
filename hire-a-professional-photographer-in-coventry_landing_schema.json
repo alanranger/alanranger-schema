@@ -40,6 +40,22 @@
         },
         {
           "@type": "Question",
+          "name": "Looking for a photographer near me in Coventry or Warwickshire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you're searching for a professional photographer near me in Coventry, Warwickshire or the West Midlands, I'm based in Coventry (CV4) and come to your business, property or venue. Choose the service you need above, or book a free 20-minute consultation and I'll recommend the right option."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hire a photographer for a one-off job?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I'm a photographer for hire for single jobs as well as ongoing work, with no retainer or contract needed: a 1-hour product or property shoot from £150, a headshot session from £150, or a staff photography training session from £175."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much does it cost to hire a photographer?",
           "acceptedAnswer": {
             "@type": "Answer",
