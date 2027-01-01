@@ -4498,7 +4498,7 @@
       "duration": "PT1800M",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "eventStatus": "https://schema.org/EventScheduled",
-      "isAccessibleForFree": true,
+      "isAccessibleForFree": false,
       "inLanguage": "en-GB",
       "organizer": {
         "@type": "Organization",
@@ -4539,7 +4539,8 @@
       "about": "Landscape photography techniques",
       "keywords": "wales, photography course, photography workshop, landscape photography, 2-5-days, Wales - Snowdonia",
       "sameAs": [
-        "https://www.alanranger.com/photographic-workshops-near-me/landscape-photography-snowdonia-workshop"
+        "https://www.alanranger.com/photographic-workshops-near-me/landscape-photography-snowdonia-workshop",
+        "https://www.alanranger.com/photo-workshops-uk/landscape-photography-snowdonia-workshops"
       ],
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -4556,7 +4557,7 @@
       },
       "offers": {
         "@type": "Offer",
-        "price": "0.00",
+        "price": "595.00",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
         "url": "https://www.alanranger.com/photographic-workshops-near-me/landscape-photography-snowdonia-workshop",
@@ -4573,6 +4574,7 @@
             "addressCountry": "GB"
           }
         },
+        "sku": "SQ0548499",
         "availabilityStarts": "2027-03-06T10:00:00.000Z",
         "itemCondition": "https://schema.org/NewCondition",
         "hasMerchantReturnPolicy": {
@@ -4590,6 +4592,123 @@
           }
         }
       },
+      "sku": "SQ0548499",
+      "brand": {
+        "@type": "Brand",
+        "name": "Alan Ranger Photography"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": 5,
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Nigel Capelle"
+          },
+          "reviewBody": "The landscape photography workshop in Snowdonia proved to be an enlightening experience, offering a comprehensive understanding of capturing nature's beauty. Led by Alan, the workshop adeptly combined theoretical insights with practical fieldwork, enhancing participants' technical skills and crea...",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2023-10-29",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Google"
+          },
+          "comment": {
+            "@type": "Comment",
+            "author": {
+              "@type": "Organization",
+              "name": "Alan Ranger Photography"
+            },
+            "text": "Thank you appreciated"
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Peter Williams"
+          },
+          "reviewBody": "Alan has a gentle approach to those people who are on a learning curve whilst being technical and knowledgeable to the more experienced photographer. Good patient manner with a sense of humour. well organised and expects the same from his clients.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2019-03-05",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Trustpilot"
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Jeremy Troth"
+          },
+          "reviewBody": "As on a previous workshop we were taken to a number of excellent locations. As always, Alan's knowledge and advice was extensive and freely given. I would thoroughly recommend him. I had a fantastic time.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2018-06-29",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Trustpilot"
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Simon  Wright"
+          },
+          "reviewBody": "I was only able to spend one day of the weekend, but Alan made me very welcome. It was my first proper workshop and I look forward to doing more in the future as I came away with lots of ideas and things to think about to take my photography forward - thank you.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2018-06-14",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Trustpilot"
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Francis Peckham"
+          },
+          "reviewBody": "Overall, a pretty good tour. Some decent locations and I felt Alan a struck a good balance between tuition and friendly travel companion ; undoubtedly a very competent tutor and I've picked up quite a bit personally. The midges and full-on sunlight were minor negatives, but that's the nature of t...",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "datePublished": "2018-06-12",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Trustpilot"
+          }
+        }
+      ],
       "potentialAction": {
         "@type": "RegisterAction",
         "target": "https://www.alanranger.com/photographic-workshops-near-me/landscape-photography-snowdonia-workshop"

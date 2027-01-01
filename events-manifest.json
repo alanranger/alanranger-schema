@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T18:45:44.559Z",
-  "totalEvents": 102,
+  "generatedAt": "2027-01-01T15:41:09.946Z",
+  "totalEvents": 103,
   "entries": [
     {
       "url": "https://www.alanranger.com/beginners-photography-lessons/camera-courses-for-beginners-coventry-wc34j",
@@ -344,6 +344,14 @@
       "group": "workshops",
       "slug": "fairy-glen-betws-y-coed-photography",
       "schemaFileName": "fairy-glen-betws-y-coed-photography_event_schema.json",
+      "faqFileName": ""
+    },
+    {
+      "url": "https://www.alanranger.com/photographic-workshops-near-me/landscape-photography-snowdonia-workshop",
+      "pathKey": "/photographic-workshops-near-me/landscape-photography-snowdonia-workshop",
+      "group": "workshops",
+      "slug": "landscape-photography-snowdonia-workshop",
+      "schemaFileName": "landscape-photography-snowdonia-workshop_event_schema.json",
       "faqFileName": ""
     },
     {
