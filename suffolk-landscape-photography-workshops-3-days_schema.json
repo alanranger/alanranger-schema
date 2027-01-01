@@ -65,7 +65,7 @@
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
         "validFrom": "2019-11-13",
-        "priceValidUntil": "2027-12-31",
+        "priceValidUntil": "2028-12-31",
         "priceSpecification": {
           "price": "995.00",
           "priceCurrency": "GBP"
